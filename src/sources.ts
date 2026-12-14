@@ -202,7 +202,7 @@ export const S = {
   ccBypass: src(
     "Claude Code: permission modes",
     "https://code.claude.com/docs/en/permission-modes#skip-all-checks-with-bypasspermissions-mode",
-    "`bypassPermissions` mode disables permission prompts and safety checks so tool calls execute immediately … Isolated containers and VMs only",
+    "`bypassPermissions` mode disables most permission prompts and safety checks so tool calls execute immediately … Isolated containers and VMs only",
   ),
   owaspHidden: src(
     "OWASP Agentic Skills Top 10: AST04 Insecure Metadata",
