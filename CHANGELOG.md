@@ -2,6 +2,10 @@
 
 Every release of `@skillland/validator`, newest first, with its release date. A version that changes scores says so on its first line. skillland.io shows this file at [skillland.io/validate/changelog](https://skillland.io/validate/changelog).
 
+## Unreleased
+
+Scoring change: `body-empty` recognizes words in Han-script instructions without requiring spaces. The three-word minimum is unchanged.
+
 ## 0.11.2 (2026-12-14)
 
 No scoring change. The Claude Code quote on `permission-bypass` follows Anthropic's edit to its permission modes page, which now says `bypassPermissions` disables "most" permission prompts and safety checks. The rule itself is unchanged.
